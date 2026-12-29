@@ -1,0 +1,83 @@
+project:
+  type: book
+
+book:
+  title: "Simulácia montáže v Plant Simulation"
+  author: "Martin Necpal"
+  chapters:
+    - index.qmd
+    - part: hlavne-okno-softveru-plant-simulation/index.qmd
+      chapters:
+        - hlavne-okno-softveru-plant-simulation/ribbon-bar.qmd
+        - hlavne-okno-softveru-plant-simulation/class-library.qmd
+        - hlavne-okno-softveru-plant-simulation/toolbox.qmd
+        - hlavne-okno-softveru-plant-simulation/praca-s-class-library-a-toolbox.qmd
+        - hlavne-okno-softveru-plant-simulation/vkladanie-modelov-do-simulacneho-modelu.qmd
+        - hlavne-okno-softveru-plant-simulation/vlastnosti-objektov-a-ich-zmena.qmd
+    - part: vytvorenie-zakladneho-simulacneho-modelu/index.qmd
+      chapters:
+        - vytvorenie-zakladneho-simulacneho-modelu/vyznam-ukazovatelov-stavu-objektu.qmd
+        - vytvorenie-zakladneho-simulacneho-modelu/nastavenie-vlastnosti-objektov-materialoveho-toku.qmd
+        - vytvorenie-zakladneho-simulacneho-modelu/zmena-zakladnych-vlastnosti-objektu-station.qmd
+    - part: presuvanie-mus/index.qmd
+      chapters:
+        - presuvanie-mus/generovanie-objektov-mus-pomocou-objektu-source.qmd
+        - presuvanie-mus/generovanie-objektov-mu-v-zadanom-intervale.qmd
+        - presuvanie-mus/generovanie-viac-typov-mu-pomocou-jedneho-zdroja-source.qmd
+        - presuvanie-mus/nahodne-generovanie-objektov-mus.qmd
+        - presuvanie-mus/zaznam-vygenerovanych-mus-do-tabulky.qmd
+    - part: cvicenie-pracovna-stanica-pre-montaz-autosedaciek/index.qmd
+      chapters:
+        - cvicenie-pracovna-stanica-pre-montaz-autosedaciek/vysledky-cielov-ulohy.qmd
+        - cvicenie-pracovna-stanica-pre-montaz-autosedaciek/pocet-skompletizovanych-sedaciek-za-960-minut-16-hodin.qmd
+        - cvicenie-pracovna-stanica-pre-montaz-autosedaciek/pracovna-stanica-pre-montaz-autosedaciek-dvoch-typov.qmd
+        - cvicenie-pracovna-stanica-pre-montaz-autosedaciek/tvorba-simulacneho-modelu.qmd
+        - cvicenie-pracovna-stanica-pre-montaz-autosedaciek/objekt-parallelstation.qmd
+        - cvicenie-pracovna-stanica-pre-montaz-autosedaciek/exit-strategia-a-objekt-flowcontrol.qmd
+    - part: statistiky-a-grafy/index.qmd
+      chapters:
+        - statistiky-a-grafy/grafy.qmd
+        - statistiky-a-grafy/vyuzivanie-grafov-typu-chart.qmd
+        - statistiky-a-grafy/histogram.qmd
+        - statistiky-a-grafy/plotter.qmd
+        - statistiky-a-grafy/object-display-panel-zobrazenie.qmd
+        - statistiky-a-grafy/zobrazenie-display-panel-ako-text.qmd
+        - statistiky-a-grafy/zobrazenie-display-panel-ako-bars.qmd
+        - statistiky-a-grafy/zobrazenie-display-panel-ako-led.qmd
+    - part: hierarchia/index.qmd
+      chapters:
+        - hierarchia/cvicenie-model-bez-vyuzitia-hierarchie.qmd
+        - hierarchia/tvorba-vlastneho-objektu-subframe.qmd
+        - hierarchia/pouzitie-vlastneho-objektu-subframe-v-simulacnom-modeli.qmd
+    - part: editor-ikon-a-vektorova-grafika/index.qmd
+      chapters:
+        - editor-ikon-a-vektorova-grafika/editor-ikon.qmd
+        - editor-ikon-a-vektorova-grafika/vytvaranie-vlastnej-ikony-pomocou-editora-ikon.qmd
+        - editor-ikon-a-vektorova-grafika/pridanie-ikony-ako-obrazka-zo-suboru.qmd
+        - editor-ikon-a-vektorova-grafika/animacia-ikony.qmd
+        - editor-ikon-a-vektorova-grafika/vektorova-grafika.qmd
+    - part: objekty-material-flow-vyuzitelne-pri-simulacii-montaze/index.qmd
+      chapters:
+        - objekty-material-flow-vyuzitelne-pri-simulacii-montaze/nastavenie-objektu-assemblystation.qmd
+        - objekty-material-flow-vyuzitelne-pri-simulacii-montaze/vyuzitie-mu-typu-container-v-simulacii-montaze.qmd
+        - objekty-material-flow-vyuzitelne-pri-simulacii-montaze/dismantlestation.qmd
+    - part: preprava-dielov-s-vyuzitim-objektu-transporter-vozik/index.qmd
+      chapters:
+        - preprava-dielov-s-vyuzitim-objektu-transporter-vozik/modelovanie-prepravy-pomocou-pasivnych-objektov-typu-conveyor.qmd
+        - preprava-dielov-s-vyuzitim-objektu-transporter-vozik/modelovanie-prepravy-pomocou-pasivnych-objektov-typu-track.qmd
+    - part: modelovanie-pracovnikov-a-sluzieb/index.qmd
+      chapters:
+        - modelovanie-pracovnikov-a-sluzieb/modelovanie-zdrojov-s-vyuzitim-objektu-exporter.qmd
+        - modelovanie-pracovnikov-a-sluzieb/nastavenie-objektu-exporter.qmd
+        - modelovanie-pracovnikov-a-sluzieb/nastavenie-objektu-importer.qmd
+        - modelovanie-pracovnikov-a-sluzieb/modelovanie-obsluhy-stroja.qmd
+        - modelovanie-pracovnikov-a-sluzieb/nastavenie-pracovneho-kalendara.qmd
+        - modelovanie-pracovnikov-a-sluzieb/modelovanie-pracovnikov-prenasajucich-vyrobky.qmd
+        - modelovanie-pracovnikov-a-sluzieb/prenasanie-viacerych-kusov-jednym-pracovnikom.qmd
+
+lang: sk
+
+format:
+  html:
+    theme: cosmo
+    number-sections: false
