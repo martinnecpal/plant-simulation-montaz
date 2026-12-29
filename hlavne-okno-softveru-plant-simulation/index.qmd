@@ -17,5 +17,3 @@ Hlavné okno aplikácie je rozdelené do štyroch základných oblastí:
 · [Toolbox](toolbox.qmd)
 
 · Okno Model
-
-· Ribbon Bar

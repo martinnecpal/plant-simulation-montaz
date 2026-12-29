@@ -8,7 +8,7 @@ Cieľ: Vytvorenie jednoduchého simulačného modelu, ktorý na základe zadaný
 
 Doba medzi príchodom základovej konštrukcie prvého typu sa riadi podľa exponenciálneho rozdelenia so strednou hodnotou 5 min, druhého typu 11 min,
 
-Doba kompletizácie sa riadi podľa normálneho rozdelenia TRIA(10,8,12) min,
+Doba kompletizácie sa riadi podľa trojuholníkového rozdelenia TRIA(10,8,12) min,
 
 Doba na prepravu po prepravníku je 30 sekúnd k pracovnej stanici a 45 sekúnd od pracovnej stanice.
 
