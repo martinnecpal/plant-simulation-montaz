@@ -1,0 +1,11 @@
+---
+description: Softvér Plant simulation využíva tri základné druhy prepravy objektov MUs.
+---
+
+# Preprava dielov s využitím objektu Transporter(vozík)
+
+{{< video https://www.youtube.com/embed/5UIoBRdrJvQ >}}
+
+* [pasívna doprava MUs pomocou dopravníkov (objekt Conveyor)](modelovanie-prepravy-pomocou-pasivnych-objektov-typu-conveyor.qmd)
+* [aktívna doprava MUs pomocou vozíkov a ciest (objekt Track a TwoLaneTrack)](modelovanie-prepravy-pomocou-pasivnych-objektov-typu-track.qmd)
+* [prenášanie pomocou pracovníkov](../modelovanie-pracovnikov-a-sluzieb/prenasanie-viacerych-kusov-jednym-pracovnikom.qmd)

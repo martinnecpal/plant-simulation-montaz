@@ -1,0 +1,7 @@
+# Modelovanie pracovníkov a služieb
+
+{{< video https://www.youtube.com/embed/80oMuVw8sIY >}}
+
+Pre využívanie modelovania pracovníkov a služieb softvér Plant Simulation využíva objekty ktoré sa nachádzajú v adresári Resources. Objekty Resources v adresári Class Library a na komponente Toolbox tnázorňuje obrázok:
+
+![Základný simlačný model pre ukážku využitia funkcie služieb](../images/zakl_sluzby.png)
