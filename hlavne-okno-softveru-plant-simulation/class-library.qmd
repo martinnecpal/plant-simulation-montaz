@@ -16,7 +16,7 @@ InformationFlow: tieto objekty zabezpečujú výmenu informácií medzi objektmi
 
 UserInterface: Objekty uľahčujú interakciu medzi užívateľom softvéru a simulačným modelom. Slúžia na zadávanie a zobrazovanie informácií o modeli a výsledky simulácie. Napr. grafy, reporty atď.
 
-MUs: (Moving Units) reprezentujú materiálový tok. Význam týchto objektov je, že MU sa presúvajú naprieč simulačným modelom. Medzi tieto objekty patrí: Časť „Part“, kontajner „Container“ a transporter „Transporter“.
+MUs: (Mobile Units) reprezentujú materiálový tok. Význam týchto objektov je, že MU sa presúvajú naprieč simulačným modelom. Medzi tieto objekty patrí: Časť „Part“, kontajner „Container“ a transporter „Transporter“.
 
 UserObjects: Nakoľko sa neodporúča meniť vlastnosti základných objektov Plant Simulation, je zaužívané vytvárať kópie základných objektov a vkladať ich do adresára UserObjects. V tomto adresári je možné meniť základné objekty podľa potrieb užívateľa tak, aby bola zachovaná základná funkcionalita základných objektov.
 
