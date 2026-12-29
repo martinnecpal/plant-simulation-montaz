@@ -1,15 +1,15 @@
 # Pridanie ikony ako obrázka zo súboru
 
-Možnosti editora ikon ktorý sa nachádza ako súčasť softvéru plant simulation nemusia vyhovovať grafickým potrebám užívateľa. Je možné vytvoriť obrázok v externom editore a tento následne po importe do editora ikon využívať v simulačnom modeli. Je vhodné vytvárať obrázok tak, aby obsahoval transparentnú vrstvu, čím sa zjednodušuje práca s obrázkom. Jednoduchú animáciu môžeme vytvoriť na nami vytvorenom objekte my\_pracovisko z predchádzajúceho príkladu. Pravým tlačidlom myši otvoríme editor ikon. Následne v sekcii File na Ribon Bare zvolíme New ![icon name](../images/icons/icon_new.png) a potom Import ![icon name](../images/icons/icon_import.png). Po na-importovaní môže výsledok vyzerať ako ukazuje obrázok:
+Možnosti editora ikon, ktorý sa nachádza ako súčasť softvéru Plant Simulation, nemusia vyhovovať grafickým potrebám užívateľa. Je možné vytvoriť obrázok v externom editore a tento následne po importe do editora ikon využívať v simulačnom modeli. Je vhodné vytvárať obrázok tak, aby obsahoval transparentnú vrstvu, čím sa zjednodušuje práca s obrázkom. Jednoduchú animáciu môžeme vytvoriť na nami vytvorenom objekte my\_pracovisko z predchádzajúceho príkladu. Pravým tlačidlom myši otvoríme editor ikon. Následne v sekcii File na Ribbon Bare zvolíme New ![icon name](../images/icons/icon_new.png) a potom Import ![icon name](../images/icons/icon_import.png). Po naimportovaní môže výsledok vyzerať, ako ukazuje obrázok:
 
 ![Príklad importu grafického súboru do editora ikon](../images/subor_do_editoru.png)
 
-Veľkosť obrázku je väčšia 115x74 čo ma za následok, že referenčný bod sa nachádza v ľavej hornej štvrtine, čo je nežiadúce. Obyčajne je referenčný bod v strede obrázka, pretože od tohto bodu sa odvodzujú všetky ostatné zobrazované časti objektu. Pokiaľ je aktívna karta edit, poklepaním na šípku dole ikony Reference Point sa zobrazí možnosť Calculate Reference Point po ktorej zvolení sa prepočíta pozícia referenčného bodu na stred obrázka. Výber možnosti znázorňuje obrázok:
+Veľkosť obrázka je väčšia, 115x74, čo má za následok, že referenčný bod sa nachádza v ľavej hornej štvrtine, čo je nežiaduce. Obyčajne je referenčný bod v strede obrázka, pretože od tohto bodu sa odvodzujú všetky ostatné zobrazované časti objektu. Pokiaľ je aktívna karta Edit, poklepaním na šípku dole ikony Reference Point sa zobrazí možnosť Calculate Reference Point, po ktorej zvolení sa prepočíta pozícia referenčného bodu na stred obrázka. Výber možnosti znázorňuje obrázok:
 
 ![Ukážka rekalkulácie referenčného bodu ikony](../images/ref_point.png)
 
-Aby sa ikona zobrazila v simulačnom modeli je potrebné zaškrtnúť voľbu Current a výsledok nastavenia potvrdiť Apply Changes vpravo hore na Ribon Bare. Pokiaľ necháme na objekte Sústruh volnu Current zaškrtnutú na Default a na objekte fréza použijeme ikonu naimportovanú zo suboru výsledok simulačného modelu bude ako na obrázku:
+Aby sa ikona zobrazila v simulačnom modeli, je potrebné zaškrtnúť voľbu Current a výsledok nastavenia potvrdiť Apply Changes vpravo hore na Ribbon Bare. Pokiaľ necháme na objekte Sústruh voľbu Current zaškrtnutú na Default a na objekte Fréza použijeme ikonu naimportovanú zo súboru, výsledok simulačného modelu bude ako na obrázku:
 
 ![Ukážka objektu SubFrame s vlastnou grafikou](../images/subframe_grafika.png)
 
-Rovnakým spôsobom je možné pridať iné zobrazenia v prípade objektu sústruh.
+Rovnakým spôsobom je možné pridať iné zobrazenia v prípade objektu Sústruh.

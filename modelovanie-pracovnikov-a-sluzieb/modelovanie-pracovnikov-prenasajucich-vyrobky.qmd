@@ -2,18 +2,18 @@
 
 {{< video https://www.youtube.com/embed/Egp1tiUKOho >}}
 
-V reálnom výrobnom systéme môže pracovník dostať za úlohu prenášať výrobky. Sumulačný model môže byť taktiež nastavený tak aby pracovník mohol presúvať objekty typu MU medzi objektami typu Material Flow. Na obrázku je znázornené jednoduché pracovisko, kde je potrebné prenášať objekty medzi objektami typu maerial flow praocivko1 a pracovisko. Zostavenie modelu je jednoduché, pozor na dôkladné pospájanie objektov Workplace (ktoré sú premenované na w1 a w2) s objektom WorkerPool a FootPath.
+V reálnom výrobnom systéme môže pracovník dostať za úlohu prenášať výrobky. Simulačný model môže byť taktiež nastavený tak, aby pracovník mohol presúvať objekty typu MU medzi objektmi typu Material Flow. Na obrázku je znázornené jednoduché pracovisko, kde je potrebné prenášať objekty medzi objektmi typu Material Flow pracovisko1 a pracovisko2. Zostavenie modelu je jednoduché, pozor na dôkladné pospájanie objektov Workplace (ktoré sú premenované na w1 a w2) s objektom WorkerPool a FootPath.
 
 ![Ukážka základného simulačného modelu pre ukážku prenášania MU pomocou pracovníkov](../images/prenasanie_workrom.png)
 
-Nastavenie začneme kontrolou priradenia objektov Workplace(w1,w2) k objektom Station(pracovisko1, pracovisko2). Otvorením nastavenia pracovisko1 a pracovisko2 misí byť na karte Attributes k položke Station: priradený správny objekt Station ako ukazuje obrázok.
+Nastavenie začneme kontrolou priradenia objektov Workplace (w1,w2) k objektom Station (pracovisko1, pracovisko2). Otvorením nastavenia pracovisko1 a pracovisko2 musí byť na karte Attributes k položke Station: priradený správny objekt Station, ako ukazuje obrázok.
 
 ![Ukážka nastavenia objektov WorkerPool](../images/objekty_workerpool.png)
 
-Otvoríme nastavenie objektu pracovisko1 a prepneme sa na kartu Importér, následne na kartu Transport, kde je potrebné zvoliť Active a priradiť do políčka MU target: požadovaný cieľ (v našom prípade pracovisko2).
+Otvoríme nastavenie objektu pracovisko1 a prepneme sa na kartu Importer, následne na kartu Transport, kde je potrebné zvoliť Active a priradiť do políčka MU target: požadovaný cieľ (v našom prípade pracovisko2).
 
 ![Ukážka nastavenia karty Importer objektu pracovisko1](../images/karta_importer.png)
 
-Štandardne je nastavený servis StandardService a štandardne je tento servis poskytovaný. V prípade rozsiahlejšieho modelu je potrebné tieto parametre nastavovať osobitne. Simulačný model funguje nasledovne. Na objekte Source je generované MU, toto MU postupuje na pracovisko1 kde sa vyžiada StandardService, ktorý poskytne WorkerPool v podobe jedného praovníka. Tento pracovník po príchode na w1 dostane informáciu o cieľovej pozícii, kam ma MU preniesť a prenesie ho. Simuláciu modelu znázorňuje obrázok:
+Štandardne je nastavený servis StandardService a štandardne je tento servis poskytovaný. V prípade rozsiahlejšieho modelu je potrebné tieto parametre nastavovať osobitne. Simulačný model funguje nasledovne. Na objekte Source je generované MU, toto MU postupuje na pracovisko1, kde sa vyžiada StandardService, ktorý poskytne WorkerPool v podobe jedného pracovníka. Tento pracovník po príchode na w1 dostane informáciu o cieľovej pozícii, kam má MU preniesť a prenesie ho. Simuláciu modelu znázorňuje obrázok:
 
 ![Ukážka výsledného simulačného modelu prenosu MU pomocou pracovníkov](../images/prenos_MU_pracovnikmi.png)

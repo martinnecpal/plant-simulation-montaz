@@ -1,6 +1,6 @@
 # Grafy
 
-Za účelom zrozumitelnej ukážky funkčnosti simulačného modelu je možné využívať grafy. Softvér plan simulation v základe umožňuje využívať tri typy grafov.
+Za účelom zrozumiteľnej ukážky funkčnosti simulačného modelu je možné využívať grafy. Softvér Plant Simulation v základe umožňuje využívať tri typy grafov.
 
 * [Chart](vyuzivanie-grafov-typu-chart.qmd)
 * [Histogram](histogram.qmd)

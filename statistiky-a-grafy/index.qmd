@@ -1,9 +1,9 @@
 # Štatistiky a grafy
 
-Väčšina objektov je schopná zbierať spracovávať a ukazovať základné štatistiky. Tieto štatistiky sa spravidla nachádzajú na karte Statistics daného objektu. Zvláštnosťou je objekt Drain, ktorý naviac obsahuje kartu Type statistics, kde sa nachádzajú ďalšie štatistické údaje obrázok:
+Väčšina objektov je schopná zbierať, spracovávať a ukazovať základné štatistiky. Tieto štatistiky sa spravidla nachádzajú na karte Statistics daného objektu. Zvláštnosťou je objekt Drain, ktorý navyše obsahuje kartu Type statistics, kde sa nachádzajú ďalšie štatistické údaje, obrázok:
 
 ![Ukážka štatistických údajov na karte Type Statistic objektu Drain](../images/stat_drain.png)
 
-Po stlačení tlačidla Detailed Statistic Table ![ icon name](../images/icons/icon_detailed_stat_table.png) sa zobrazia kompletné štatistické údaje o každom MU oddelene obrázok:
+Po stlačení tlačidla Detailed Statistic Table ![ icon name](../images/icons/icon_detailed_stat_table.png) sa zobrazia kompletné štatistické údaje o každom MU oddelene, obrázok:
 
 ![Zobrazenie oddelených štatistických údajov o mobilných objektoch](../images/stat_udaje.png)
