@@ -1,8 +1,8 @@
 ---
-description: Softvér Plant simulation využíva tri základné druhy prepravy objektov MUs.
+description: Softvér Plant Simulation využíva tri základné druhy prepravy objektov MUs.
 ---
 
-# Preprava dielov s využitím objektu Transporter(vozík)
+# Preprava dielov s využitím objektu Transporter (vozík)
 
 {{< video https://www.youtube.com/embed/5UIoBRdrJvQ >}}
 

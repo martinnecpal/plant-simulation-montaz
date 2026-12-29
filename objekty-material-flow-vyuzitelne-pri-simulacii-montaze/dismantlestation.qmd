@@ -4,4 +4,4 @@ Objekt DismantleStation slúži na odoberanie objektov, ktoré sa nachádzajú n
 
 ![Ukážka využitia objektu DismantleStation v simulačnom modeli](../images/dismantlestation.png)
 
-Jediná vlastnosť ktorú je potrebné nastaviť v prípade objektu DismantleStation je na karte Attributes: Detach MUs.
+Jediná vlastnosť, ktorú je potrebné nastaviť v prípade objektu DismantleStation, je na karte Attributes: Detach MUs.
